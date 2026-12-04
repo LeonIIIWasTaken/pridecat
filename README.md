@@ -86,7 +86,7 @@ Colorize your terminal output with pride!
 
 ## Building
 
-On any *nix system it _should_ be as simple as:
+Version I'm working on now (not the original, I just use this to add new flags)
 
 ```
 git clone https://github.com/leoniiiwastaken/pridecat.git
@@ -94,8 +94,7 @@ cd pridecat
 make && make install
 ```
 
-If you want to use the original, this _should_ work:
-(Slight warning, last edit on this version at the time of typing this was 3 years ago)
+Original version (I might publish all changes to here, we'll see :)
 ```
 git clone https://github.com/lunasorcery/pridecat.git
 cd pridecat
