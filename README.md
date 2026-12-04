@@ -48,8 +48,15 @@ Colorize your terminal output with pride!
 --pansexual,--pan
 	Pansexual pride flag designed by Evie Varney in 2010
 
+--transfeminine, --transfem
+    Transfeminine pride flag designed by Monica Helms in 1999
+
 --transgender,--trans
 	Transgender pride flag designed by Monica Helms in 1999
+
+--transmasculine,--transmasc        
+      Transmaculine pride flag designed by an unknown creator in ????, submitted to pride-flags-for-us
+
 ```
 
 ## Additional options
