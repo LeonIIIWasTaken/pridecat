@@ -89,6 +89,14 @@ Colorize your terminal output with pride!
 On any *nix system it _should_ be as simple as:
 
 ```
+git clone https://github.com/leoniiiwastaken/pridecat.git
+cd pridecat
+make && make install
+```
+
+If you want to use the original, this _should_ work:
+(Slight warning, last edit on this version at the time of typing this was 3 years ago)
+```
 git clone https://github.com/lunasorcery/pridecat.git
 cd pridecat
 make && make install
