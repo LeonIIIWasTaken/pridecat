@@ -131,6 +131,20 @@ std::map<std::string, flag_t const> allFlags = {
 		{ 0xB57EDC, 0xB57EDC, 0xFFFFFF, 0xFFFFFF, 0x4A8123, 0x4A8123 },
 		"Genderqueer pride flag designed by Marilyn Roxie in 2011"
 	} },
+	
+    { "transfeminine", {
+		// info/colors: https://www.flagcolorcodes.com/transfeminine
+		// more info: https://en.wikipedia.org/wiki/Transgender_flag
+		{ 0x73deff, 0xffe1ed, 0xffb5d6, 0xfe8cbf, 0xffb5d6, 0xffe1ed, 0x73deff },
+		"Transfeminine pride flag designed by Monica Helms in 1999"
+	} },
+	
+    { "transmasculine", {
+		// info/colors: https://www.flagcolorcodes.com/transmasculine
+		// more info: https://lgbtqia.wiki/wiki/Transmasculine
+		{ 0xff8abd, 0xcdf5fe, 0x9aebff, 0x74dfff, 0x9aebff, 0xcdf5fe, 0xff8abd },
+		"Transmaculine pride flag designed by an unkown creator in ????, submitted to pride-flags-for-us"
+	} },
 };
 
 std::map<std::string, std::string> aliases = {
